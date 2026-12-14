@@ -1,0 +1,102 @@
+{
+  "Q1_focus_ranks_BGR": {
+    "I1": 52,
+    "I2": 50,
+    "I3": 55
+  },
+  "Q1_group_ranks": {
+    "BGR": {
+      "I1": 52,
+      "I2": 50,
+      "I3": 55
+    },
+    "COG": {
+      "I1": 119,
+      "I2": 119,
+      "I3": 114
+    },
+    "LKA": {
+      "I1": 102,
+      "I2": 103,
+      "I3": 108
+    },
+    "NAM": {
+      "I1": 110,
+      "I2": 104,
+      "I3": 106
+    },
+    "IDN": {
+      "I1": 91,
+      "I2": 88,
+      "I3": 85
+    },
+    "PAK": {
+      "I1": 116,
+      "I2": 117,
+      "I3": 128
+    }
+  },
+  "Q1_mean_abs_rank_change_I1_to_I2": 2.17,
+  "Q1_mean_abs_rank_change_I1_to_I3": 6.0,
+  "Q2_mean_abs_spearman": {
+    "lfp_female": 0.044,
+    "urban": 0.555,
+    "fertility": 0.63,
+    "ter_gross": 0.636,
+    "internet": 0.664,
+    "life_exp": 0.687,
+    "u5mr": 0.688,
+    "log_gdppc_ppp": 0.7
+  },
+  "Q2_least_correlated_indicator": "lfp_female",
+  "Q3_base_year": 1950,
+  "Q3_avg_annual_growth_pct": 2.86,
+  "Q3_tail_2018_2022": {
+    "2018": {
+      "log_gdppc": 9.7972,
+      "MA5": 9.7885,
+      "HP100": 9.7976
+    },
+    "2019": {
+      "log_gdppc": 9.8438,
+      "MA5": 9.821,
+      "HP100": 9.8253
+    },
+    "2020": {
+      "log_gdppc": 9.8094,
+      "MA5": 9.8548,
+      "HP100": 9.8535
+    },
+    "2021": {
+      "log_gdppc": 9.8911,
+      "MA5": NaN,
+      "HP100": 9.8822
+    },
+    "2022": {
+      "log_gdppc": 9.9327,
+      "MA5": NaN,
+      "HP100": 9.9111
+    }
+  },
+  "Q4_doubling_years": {
+    "Bulgaria": 1963,
+    "Congo, Rep.": 1981,
+    "Sri Lanka": 1991,
+    "Namibia": 2011,
+    "Indonesia": 1977,
+    "Pakistan": 1983
+  },
+  "Q4_doubling_year_focus_BGR": 1963,
+  "Q4_sd6_1950_2022": [
+    0.49,
+    0.58
+  ],
+  "Q4_sdall_1950_2022": [
+    0.94,
+    1.27
+  ],
+  "Q4_sd6_1950_2022_ddof0_for_reference": [
+    0.45,
+    0.53
+  ]
+}
